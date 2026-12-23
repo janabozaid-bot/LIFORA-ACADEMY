@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101810">
+<meta name="description" content="LIFORA Academy — تعلّم التكنولوجيا والمهارات الرقمية خطوة بخطوة">
+<title>LIFORA Academy</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="mark">L</span><span>LIFORA <b>ACADEMY</b></span></a><div><button id="langBtn" class="ghost">English</button> <button id="installBtn" class="ghost" hidden>تثبيت التطبيق</button></div></header>
+<main class="shell">
+<section class="hero panel"><div><p class="eyebrow" data-ar="أكاديميتك الرقمية تبدأ من هنا" data-en="Your digital academy starts here">أكاديميتك الرقمية تبدأ من هنا</p><h1 data-ar="تعلّم اليوم، واصنع مستقبلك الرقمي." data-en="Learn today. Build your digital future.">تعلّم اليوم، واصنع مستقبلك الرقمي.</h1><p class="muted" data-ar="دروس قصيرة، اختبارات ممتعة، ومسار واضح من الصفر إلى مستوى متقدم." data-en="Short lessons, fun quizzes, and a clear path from beginner to advanced.">دروس قصيرة، اختبارات ممتعة، ومسار واضح من الصفر إلى مستوى متقدم.</p><button id="continueBtn" class="primary" data-ar="تابع التعلّم" data-en="Continue learning">تابع التعلّم</button></div><div class="art"><div class="orb"></div><div class="logo-big">L<span>+</span></div></div></section>
+<section class="stats"><article class="panel"><b>⚡ <span id="xp">0</span></b><small data-ar="نقاط الخبرة" data-en="XP points">نقاط الخبرة</small></article><article class="panel"><b>🔥 <span id="streak">0</span></b><small data-ar="أيام متتالية" data-en="Day streak">أيام متتالية</small></article><article class="panel"><b>🏅 <span id="done">0</span></b><small data-ar="دروس مكتملة" data-en="Lessons completed">دروس مكتملة</small></article></section>
+<div class="heading"><div><p class="eyebrow" data-ar="مسار التعلّم" data-en="Learning path">مسار التعلّم</p><h2 data-ar="اختر مجالاً وابدأ رحلتك" data-en="Choose a topic and start">اختر مجالاً وابدأ رحلتك</h2></div><b id="percent">0%</b></div><div class="track"><div id="bar"></div></div>
+<section id="courses" class="courses"></section>
+<section id="lesson" class="panel lesson" hidden><div class="lesson-top"><div><p class="eyebrow" id="courseName"></p><h2 id="lessonName"></h2></div><button id="close" class="ghost">×</button></div><p id="lessonText" class="lesson-text"></p><strong id="question"></strong><div id="answers" class="answers"></div><p id="feedback" aria-live="polite"></p><button id="check" class="primary">تحقّق من الإجابة</button></section>
+<footer>© <span id="year"></span> LIFORA DIGITAL — <span data-ar="التعلّم رحلة، وكل خطوة تصنع فرقاً." data-en="Learning is a journey. Every step matters.">التعلّم رحلة، وكل خطوة تصنع فرقاً.</span></footer>
+</main><script src="app.js" defer></script>
+</body></html>
